@@ -1,0 +1,13 @@
+# Python Virtual Environment
+.venv/
+env/
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Data and Models
+# In industry, large models are often stored elsewhere, 
+# but for a portfolio, we will keep them as proof.
+# data/social_media_data.csv
